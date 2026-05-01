@@ -1,0 +1,11 @@
+gene_name,n_svs,n_cancer_traits,sv_types,mean_af,min_pvalue,best_cancer,best_priority
+SYCP3,2,4,"DEL,INS",0.041059,7.9999999999999995e-115,Non-melanoma skin cancer,0.8614151999999999
+HEI10,6,6,"DEL,DUP",0.004392333333333334,6.999999999999999e-42,Cutaneous melanoma or hair colour,0.7975607334200537
+STAG3,6,1,"DEL,DUP",0.04653833333333334,2e-10,Colorectal cancer,0.7934962000867203
+MLH3,8,3,DEL,0.005468263157894737,3e-11,Prostate cancer,0.7901911749056068
+SYCP2,23,3,"DEL,DUP",0.06443962,5e-11,Metastasis in stage I-III microsatellite instability low/stable colorectal cancer (time to event),0.7753559749056067
+MSH4,8,1,"DEL,DUP",0.012013625,1e-08,Pancreatic cancer,0.6993664000000002
+RNF212,57,3,"DEL,DUP,INS",0.04221884732824427,7e-25,Colorectal cancer,0.6979544
+REC8,20,1,"DEL,DUP,INS",0.04383375,3e-11,Prostate cancer,0.6683903749056068
+SMC1B,7,8,"DEL,DUP",0.028186000000000003,1e-12,Breast cancer,0.6426584000000001
+HORMAD2,8,1,"DEL,DUP",0.03076375,3e-09,Invasive breast cancer,0.4561399749056067
