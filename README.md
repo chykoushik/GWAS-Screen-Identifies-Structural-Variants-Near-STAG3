@@ -1,7 +1,7 @@
 # GWAS Screen Identifies Structural Variants Near STAG3 at a Colorectal Cancer Risk Locus
 
 **Author:** Koushik Chowdhury  
-**Affiliations:** Universität des Saarlandes and Hochschule für Technik und Wirtschaft des Saarlandes, Germany  
+**Affiliations:** Universität des Saarlandes & Hochschule für Technik und Wirtschaft des Saarlandes, Germany  
 **ORCID:** 0009-0007-6319-3769  
 **Contact:** kchy494@gmail.com
 
